@@ -1,0 +1,26 @@
+{
+  "name": "ilc-site",
+  "version": "1.0.0",
+  "description": "Sitio y portal de International Languages Center",
+  "main": "server.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "create-teacher": "node scripts/create-teacher.js",
+    "test": "node --test test/app.test.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "13.2.0",
+    "express": "5.3.0",
+    "express-rate-limit": "8.7.6",
+    "helmet": "9.0.0",
+    "multer": "2.5.0",
+    "pdf-lib": "1.17.1"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
